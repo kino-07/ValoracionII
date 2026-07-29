@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "docker",
+			"path": "../../../Downloads/ValoracionII-CasoPractico (1)/ValoracionII/docker"
+		},
+		{
+			"name": "ValoracionII",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
